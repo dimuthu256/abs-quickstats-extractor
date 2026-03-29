@@ -1,0 +1,71 @@
+POA,TotalPeople,Condition,Area_Count,Area_Percent,VIC_Count,VIC_Percent,AUS_Count,AUS_Percent
+POA3271,188,Type of long-term health condition All people,3271 VIC,"3271, VIC",Victoria,Victoria,Australia,Australia
+POA3271,188,Arthritis,18,9.6,518633,8.0,2150396,8.5
+POA3271,188,Asthma,13,6.9,543047,8.4,2068020,8.1
+POA3271,188,Cancer (including remission),6,3.2,179326,2.8,732152,2.9
+POA3271,188,Dementia (including Alzheimer's),0,0.0,45946,0.7,189162,0.7
+POA3271,188,Diabetes (excluding gestational diabetes),4,2.1,303371,4.7,1198721,4.7
+POA3271,188,Heart disease (including heart attack or angina),4,2.1,243130,3.7,999096,3.9
+POA3271,188,Kidney disease,0,0.0,57437,0.9,231777,0.9
+POA3271,188,Lung condition (including COPD or emphysema),0,0.0,97270,1.5,441109,1.7
+POA3271,188,Mental health condition (including depression or anxiety),11,5.9,571150,8.8,2231543,8.8
+POA3271,188,Stroke,0,0.0,59844,0.9,234609,0.9
+POA3271,188,Any other long-term health condition(s),8,4.3,519110,8.0,2041929,8.0
+POA3271,188,No long-term health condition(s),109,58.0,3969506,61.0,15292718,60.2
+POA3271,188,Not stated,35,18.6,492709,7.6,2066251,8.1
+POA3053,16034,Type of long-term health condition All people,3053 VIC,"3053, VIC",Victoria,Victoria,Australia,Australia
+POA3053,16034,Arthritis,552,3.4,518633,8.0,2150396,8.5
+POA3053,16034,Asthma,1166,7.3,543047,8.4,2068020,8.1
+POA3053,16034,Cancer (including remission),246,1.5,179326,2.8,732152,2.9
+POA3053,16034,Dementia (including Alzheimer's),125,0.8,45946,0.7,189162,0.7
+POA3053,16034,Diabetes (excluding gestational diabetes),329,2.1,303371,4.7,1198721,4.7
+POA3053,16034,Heart disease (including heart attack or angina),307,1.9,243130,3.7,999096,3.9
+POA3053,16034,Kidney disease,71,0.4,57437,0.9,231777,0.9
+POA3053,16034,Lung condition (including COPD or emphysema),96,0.6,97270,1.5,441109,1.7
+POA3053,16034,Mental health condition (including depression or anxiety),1657,10.3,571150,8.8,2231543,8.8
+POA3053,16034,Stroke,97,0.6,59844,0.9,234609,0.9
+POA3053,16034,Any other long-term health condition(s),1070,6.7,519110,8.0,2041929,8.0
+POA3053,16034,No long-term health condition(s),10864,67.8,3969506,61.0,15292718,60.2
+POA3053,16034,Not stated,1197,7.5,492709,7.6,2066251,8.1
+POA3060,14274,Type of long-term health condition All people,3060 VIC,"3060, VIC",Victoria,Victoria,Australia,Australia
+POA3060,14274,Arthritis,1109,7.8,518633,8.0,2150396,8.5
+POA3060,14274,Asthma,972,6.8,543047,8.4,2068020,8.1
+POA3060,14274,Cancer (including remission),291,2.0,179326,2.8,732152,2.9
+POA3060,14274,Dementia (including Alzheimer's),110,0.8,45946,0.7,189162,0.7
+POA3060,14274,Diabetes (excluding gestational diabetes),891,6.2,303371,4.7,1198721,4.7
+POA3060,14274,Heart disease (including heart attack or angina),518,3.6,243130,3.7,999096,3.9
+POA3060,14274,Kidney disease,128,0.9,57437,0.9,231777,0.9
+POA3060,14274,Lung condition (including COPD or emphysema),159,1.1,97270,1.5,441109,1.7
+POA3060,14274,Mental health condition (including depression or anxiety),956,6.7,571150,8.8,2231543,8.8
+POA3060,14274,Stroke,132,0.9,59844,0.9,234609,0.9
+POA3060,14274,Any other long-term health condition(s),1044,7.3,519110,8.0,2041929,8.0
+POA3060,14274,No long-term health condition(s),8945,62.7,3969506,61.0,15292718,60.2
+POA3060,14274,Not stated,1301,9.1,492709,7.6,2066251,8.1
+POA3078,12237,Type of long-term health condition All people,3078 VIC,"3078, VIC",Victoria,Victoria,Australia,Australia
+POA3078,12237,Arthritis,775,6.3,518633,8.0,2150396,8.5
+POA3078,12237,Asthma,1109,9.1,543047,8.4,2068020,8.1
+POA3078,12237,Cancer (including remission),316,2.6,179326,2.8,732152,2.9
+POA3078,12237,Dementia (including Alzheimer's),78,0.6,45946,0.7,189162,0.7
+POA3078,12237,Diabetes (excluding gestational diabetes),362,3.0,303371,4.7,1198721,4.7
+POA3078,12237,Heart disease (including heart attack or angina),344,2.8,243130,3.7,999096,3.9
+POA3078,12237,Kidney disease,66,0.5,57437,0.9,231777,0.9
+POA3078,12237,Lung condition (including COPD or emphysema),120,1.0,97270,1.5,441109,1.7
+POA3078,12237,Mental health condition (including depression or anxiety),1461,11.9,571150,8.8,2231543,8.8
+POA3078,12237,Stroke,97,0.8,59844,0.9,234609,0.9
+POA3078,12237,Any other long-term health condition(s),1105,9.0,519110,8.0,2041929,8.0
+POA3078,12237,No long-term health condition(s),7477,61.1,3969506,61.0,15292718,60.2
+POA3078,12237,Not stated,750,6.1,492709,7.6,2066251,8.1
+POA3103,15621,Type of long-term health condition All people,3103 VIC,"3103, VIC",Victoria,Victoria,Australia,Australia
+POA3103,15621,Arthritis,1171,7.5,518633,8.0,2150396,8.5
+POA3103,15621,Asthma,1033,6.6,543047,8.4,2068020,8.1
+POA3103,15621,Cancer (including remission),502,3.2,179326,2.8,732152,2.9
+POA3103,15621,Dementia (including Alzheimer's),143,0.9,45946,0.7,189162,0.7
+POA3103,15621,Diabetes (excluding gestational diabetes),601,3.8,303371,4.7,1198721,4.7
+POA3103,15621,Heart disease (including heart attack or angina),644,4.1,243130,3.7,999096,3.9
+POA3103,15621,Kidney disease,131,0.8,57437,0.9,231777,0.9
+POA3103,15621,Lung condition (including COPD or emphysema),156,1.0,97270,1.5,441109,1.7
+POA3103,15621,Mental health condition (including depression or anxiety),932,6.0,571150,8.8,2231543,8.8
+POA3103,15621,Stroke,146,0.9,59844,0.9,234609,0.9
+POA3103,15621,Any other long-term health condition(s),1268,8.1,519110,8.0,2041929,8.0
+POA3103,15621,No long-term health condition(s),10391,66.5,3969506,61.0,15292718,60.2
+POA3103,15621,Not stated,756,4.8,492709,7.6,2066251,8.1
